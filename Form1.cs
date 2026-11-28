@@ -6,5 +6,15 @@ namespace YMH219_KeyEventLogger
         {
             InitializeComponent();
         }
+
+        private void lblDurum_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
