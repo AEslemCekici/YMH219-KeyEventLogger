@@ -46,7 +46,6 @@
             lblDurum.Size = new Size(194, 28);
             lblDurum.TabIndex = 0;
             lblDurum.Text = "● Kayıt Durduruldu";
-            lblDurum.Click += lblDurum_Click;
             // 
             // btnBaslat
             // 
